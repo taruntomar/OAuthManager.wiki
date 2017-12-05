@@ -1,15 +1,13 @@
-  - [AuthConfig ](AuthConfig)
-  - [LocalStorageManager ](LocalStorageManager)
-- [Entities ](N.Open.OAuthManager)
+[AuthConfig ](AuthConfig)
+[LocalStorageManager ](LocalStorageManager)
+[Entities ](N.Open.OAuthManager)
   - [AuthCode ](AuthCode)
   - [GrantType ](AuthCode)
   - [TokenRetrivalType ](AuthCode)
-    
 - [AzureAD ](G.AzureAD)
   - [Authenticator ](AzureAD.Authenticator)
   - [AuthenticatorV2 ](AzureAD.AuthenticatorV2)
   - [StateManager ](AzureAD.StateManager)
-
 - [AzureAD.Entities ](N.Azure.Entities)
   - [AccessToken ](Azure.Entities.AccessToken)
   - [AccessTokenResult ](Azure.Entities.AccessTokenResult)
@@ -17,4 +15,3 @@
   - [OAuthError ](Azure.Entities.OAuthError)
   - [OAuthErrors Enumeration](Azure.Entities.OAuthErrors)
   - [EndPointType Enumeration](AzureAD.Entities.EndPointType)
-
